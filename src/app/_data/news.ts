@@ -8,6 +8,14 @@ export type NewsType = {
 
 const NEWS_LIST: NewsType[] = [
   {
+    date: "December 9, 2026",
+    description:
+      "We participated in SEMICON Japan 2026 at Tokyo International Exhibition Center from December 9 to 11.",
+    id: 28,
+    link: "",
+    imgPath: "/_images/news/20261211_Semicon2026_join.jpg",
+  },
+  {
     date: "December 17, 2025",
     description:
       "We won the Grand Prize at Academia Award in Semicon Japan 2025!",
@@ -18,7 +26,7 @@ const NEWS_LIST: NewsType[] = [
   {
     date: "December 16, 2025",
     description:
-      "We participated in SEMICON Japan at Tokyo International Exhibition Center from December 17 to 19.",
+      "We participated in SEMICON Japan 2025 at Tokyo International Exhibition Center from December 17 to 19.",
     id: 26,
     link: "",
     imgPath: "/_images/news/20251216_Semicon2025_join.jpg",
